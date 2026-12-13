@@ -1,0 +1,33 @@
+name: Curated Pathway Template Submission
+description: Propose or submit a reviewed JSON wellness pathway template (Issue #8)
+title: "[Template]: "
+labels: ["Open-for-all", "Easy"]
+body:
+  - type: input
+    id: filename
+    attributes:
+      label: Template Filename
+      placeholder: "content/templates/sleep_circadian_reset.json"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Wellness Category
+      options:
+        - fitness
+        - sleep
+        - skincare
+        - haircare
+        - nutrition
+        - mental_wellness
+        - productivity
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Pathway Goal & Safety Note
+      description: Briefly describe the routine and confirm non-medical disclaimers are included.
+    validations:
+      required: true

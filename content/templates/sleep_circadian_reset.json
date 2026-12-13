@@ -1,0 +1,95 @@
+{
+  "id": "sleep-circadian-reset-v1",
+  "title": "2-Week Circadian Sleep Reset",
+  "category": "sleep",
+  "description": "A gentle 2-week routine to shift late-night sleep schedules earlier using morning light, caffeine cutoffs, and a wind-down ritual.",
+  "targetAudience": "Students and beginners fixing irregular sleep timings",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general sleep-hygiene habit plan, not medical advice. If you have chronic insomnia, sleep apnea, or severe fatigue, consult a doctor.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Consistent Wake Anchor",
+      "rewardBadge": "Early Light Explorer"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Steady Sleep Rhythm",
+      "rewardBadge": "Circadian Reset Master"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Anchor Morning Light & Cutoffs",
+      "tasks": [
+        {
+          "taskId": "sleep-p1-t1",
+          "title": "10-Minute Morning Sunlight",
+          "description": "Step outside or sit near an open window within 30 minutes of waking up to signal your circadian clock.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "sleep-p1-t2",
+          "title": "Afternoon Caffeine Cutoff",
+          "description": "Switch from coffee, energy drinks, or strong tea to water or herbal tea after 2:00 PM.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "14:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "sleep-p1-t3",
+          "title": "Dim Screens 30 Minutes Before Bed",
+          "description": "Enable night-shift mode, lower room lights, and plug your phone in away from your pillow.",
+          "durationMinutes": 30,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "23:00",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Wind-Down & Recovery",
+      "tasks": [
+        {
+          "taskId": "sleep-p2-t1",
+          "title": "10-Minute Morning Sunlight & Water",
+          "description": "Drink a glass of water and get 10 minutes of natural daylight within 20 minutes of waking.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "07:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "sleep-p2-t2",
+          "title": "5-Minute Brain Dump Before Sleep",
+          "description": "Write down tomorrow's top 3 tasks on paper so your mind can settle before getting into bed.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "22:30",
+          "equipmentNeeded": ["Notebook", "Pen"]
+        },
+        {
+          "taskId": "sleep-p2-t3",
+          "title": "4-7-8 Breathing Wind-Down",
+          "description": "Do 4 slow cycles of 4-7-8 breathing in bed to lower your heart rate before sleep.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "22:45",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}

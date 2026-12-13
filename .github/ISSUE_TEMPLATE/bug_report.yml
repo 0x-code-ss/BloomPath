@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a bug or UI overflow in BloomPath
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Run with USE_MOCK_AI=true
+        2. Open Explore tab...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device / Environment
+      placeholder: "Android 14 Emulator / Pixel 7 / Chrome Web"
+    validations:
+      required: true

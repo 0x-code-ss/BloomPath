@@ -1,0 +1,56 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ / Android Studio / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+
+# Android / Signing Secrets
+*.jks
+*.keystore
+key.properties
+**/android/key.properties
+**/android/app/google-services.json
+
+# iOS Secrets
+**/ios/Runner/GoogleService-Info.plist
+
+# Node / Firebase Cloud Functions
+node_modules/
+**/node_modules/
+backend/functions/lib/
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+.firebaserc
+!.firebaserc.example

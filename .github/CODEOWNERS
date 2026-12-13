@@ -1,0 +1,10 @@
+# Protect shared core contracts, schemas, and repo automation from accidental overwrites.
+# Feature work inside apps/mobile/lib/features/ and content/templates/ stays unblocked.
+
+/.github/                     @opencodeiiita/bloompath-maintainers
+/schemas/                     @opencodeiiita/bloompath-maintainers
+/backend/functions/src/schemas/ @opencodeiiita/bloompath-maintainers
+/apps/mobile/lib/models/      @opencodeiiita/bloompath-maintainers
+/apps/mobile/lib/core/        @opencodeiiita/bloompath-maintainers
+/firebase.json                @opencodeiiita/bloompath-maintainers
+/firestore.rules              @opencodeiiita/bloompath-maintainers

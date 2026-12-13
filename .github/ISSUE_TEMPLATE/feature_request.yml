@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement or new wellness capability for BloomPath
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Goal
+      description: What user pain point does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how this fits into BloomPath's existing architecture.
+    validations:
+      required: true
