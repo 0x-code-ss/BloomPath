@@ -1,18 +1,19 @@
-﻿# BloomPath
+# BloomPath
 
 > Turn personal health and lifestyle goals into structured, trackable daily roadmaps.
 
-**OpenCode '26** Â· GeekHaven, IIIT Allahabad (App Development Wing)  
-**Event dates:** 13 Dec 2026 â€“ 17 Jan 2027  
-**Live web preview:** `https://bloompath-303cd.web.app`
+**OpenCode '26** · GeekHaven, IIIT Allahabad (App Development Wing)  
+**Event dates:** 13 Dec 2026 – 17 Jan 2027  
+**Live Demo:** [Click here to explore BloomPath](https://bloompath-303cd.web.app)
 
 ---
 
 ## What is BloomPath?
 
-Most AI wellness tools just dump a wall of text and leave you on your own. **BloomPath** actually turns natural-language goals â€” like *"fix my 3 AM sleep schedule"*, *"start working out at home with no gear"*, or *"build an acne-safe skincare routine"* â€” into a structured plan you can follow day by day.
+Most AI wellness tools just dump a wall of text and leave you on your own. **BloomPath** actually turns natural-language goals — like *"fix my 3 AM sleep schedule"*, *"start working out at home with no gear"*, or *"build an acne-safe skincare routine"* — into a structured plan you can follow day by day.
 
 Here is the basic flow:
+
 1. You describe a goal in plain English (or pick one of our reviewed templates).
 2. A Firebase Cloud Function checks safety guardrails and asks Gemini 1.5 Flash for a strict JSON roadmap (phases, tasks, durations, milestones, and safety notes).
 3. The app saves the roadmap to Firestore, schedules local reminders on Android, and tracks your daily check-offs and streaks.
@@ -27,13 +28,13 @@ Here is the basic flow:
 We keep BloomPath running on **Flutter Web (Chrome)** from Day 1 so contributors on 8 GB laptops don't have to fight with heavy Android emulators. Most issues work completely offline using **Mock Mode** (`USE_MOCK_AI=true`).
 
 ```bash
-git clone https://github.com/<your-username>/bloompath.git
-cd bloompath/apps/mobile
+git clone https://github.com/opencodeiiita/BloomPath.git
+cd BloomPath/apps/mobile
 flutter pub get
 flutter run -d chrome --dart-define=USE_MOCK_AI=true
 ```
 
-Tip: Open Chrome DevTools (`F12` -> Toggle Device Toolbar) and set the viewport to **`390 x 844`** while building UI so it looks right on phones too.
+**Tip:** Open Chrome DevTools (`F12` → Toggle Device Toolbar) and set the viewport to **390 × 844** while building UI so it looks right on phones too.
 
 For backend/emulator setup or testing Android notifications on a real phone, read **[INSTALLATION.md](INSTALLATION.md)**.
 
@@ -53,16 +54,16 @@ For backend/emulator setup or testing Android notifications on a real phone, rea
 ## Repo layout
 
 ```text
-bloompath/
-â”œâ”€â”€ apps/mobile/          # Flutter app (runs in Chrome & Android)
-â”œâ”€â”€ backend/functions/    # Firebase Cloud Functions + Zod schemas + Gemini proxy
-â”œâ”€â”€ content/templates/    # Reviewed JSON wellness roadmaps (1 file per plan)
-â”œâ”€â”€ contributors/         # Onboarding files (<github_username>.md)
-â”œâ”€â”€ design/               # Logo, app icon, and Figma links
-â”œâ”€â”€ docs/                 # Wellness guides, setup notes, security audits
-â”œâ”€â”€ schemas/              # Draft-07 JSON schemas
-â”œâ”€â”€ scripts/              # Template validator and helper scripts
-â””â”€â”€ .github/              # CI workflows, PR/issue templates, CODEOWNERS
+BloomPath/
+├── apps/mobile/          # Flutter app (runs in Chrome & Android)
+├── backend/functions/    # Firebase Cloud Functions + Zod schemas + Gemini proxy
+├── content/templates/    # Reviewed JSON wellness roadmaps (1 file per plan)
+├── contributors/         # Onboarding files (<github_username>.md)
+├── design/               # Logo, app icon, and Figma links
+├── docs/                 # Wellness guides, setup notes, security audits
+├── schemas/              # Draft-07 JSON schemas
+├── scripts/              # Template validator and helper scripts
+└── .github/              # CI workflows, PR/issue templates, CODEOWNERS
 ```
 
 ---
@@ -79,4 +80,3 @@ bloompath/
 ## License
 
 Code is under the **[MIT License](LICENSE)**. Icons, illustrations, and third-party assets follow [assets/ATTRIBUTION.md](assets/ATTRIBUTION.md).
-
