@@ -1,0 +1,95 @@
+{
+  "id": "ergonomics-desk-posture-reset-v1",
+  "title": "2-Week Desk Ergonomics & Posture Reset",
+  "category": "ergonomics",
+  "description": "A simple 2-week plan for students and developers to fix screen height, take regular movement breaks, and reduce neck and shoulder stiffness during long study or coding sessions.",
+  "targetAudience": "Students and programmers spending 6+ hours daily at a desk",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general posture and desk-setup habit plan, not medical or physiotherapy advice. Stop any stretch that causes sharp pain and consult a qualified doctor or physiotherapist for persistent back or neck pain.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Ergonomic Workspace Ready",
+      "rewardBadge": "Desk Setup Builder"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Active Sitting Routine",
+      "rewardBadge": "Posture Habit Keeper"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Fix Desk Setup & Eye Breaks",
+      "tasks": [
+        {
+          "taskId": "ergo-p1-t1",
+          "title": "Eye-Level Screen Check",
+          "description": "Raise your laptop or monitor using a stand or stack of books so the top third of the screen is roughly at eye level and an arm's length away.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Thu"],
+          "recommendedTime": "09:30",
+          "equipmentNeeded": ["Laptop stand or sturdy books"]
+        },
+        {
+          "taskId": "ergo-p1-t2",
+          "title": "20-20-20 Eye Relief Breaks",
+          "description": "Every 20 minutes during study blocks, look at an object about 20 feet away for 20 seconds to relax eye strain.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "11:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "ergo-p1-t3",
+          "title": "Seated Shoulder Rolls & Neck Reset",
+          "description": "Sit tall with both feet flat on the floor, roll your shoulders backward 10 times slowly, and gently tuck your chin for 5 seconds.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "16:00",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Hourly Stand-Ups & Mobility",
+      "tasks": [
+        {
+          "taskId": "ergo-p2-t1",
+          "title": "Hourly 3-Minute Stand & Walk",
+          "description": "Stand up at least once every hour during long coding sessions to refill water or walk around the room.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "12:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "ergo-p2-t2",
+          "title": "Doorway Chest Opener Stretch",
+          "description": "Place forearms on a doorway frame and lean forward gently for 20 seconds twice to counter rounded shoulders from typing.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "18:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "ergo-p2-t3",
+          "title": "Wrist & Forearm Unwind",
+          "description": "Extend each arm forward and gently stretch your wrist flexors and extensors for 15 seconds per side after heavy keyboard work.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "20:00",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
