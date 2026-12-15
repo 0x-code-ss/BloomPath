@@ -1,0 +1,95 @@
+{
+  "id": "wellness-healthier-life-v1",
+  "title": "Healthier Life!",
+  "category": "wellness",
+  "description": "Just small habits bring BIG changes! Simple daily habits for posture, eyes, hair care, breathing, and morning meditation.",
+  "targetAudience": "Students and people spending long time on screens daily",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is only a general daily habit plan and not medical advice. We do not take responsibility for improper habits or issues caused by that. Stop right away if you feel dizzy or uncomfortable and consult a doctor.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Posture and Eye Care",
+      "rewardBadge": "Week 1 Done"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Daily Routine Complete",
+      "rewardBadge": "Healthier Life"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Posture and Eyes",
+      "tasks": [
+        {
+          "taskId": "wellness-p1-t1",
+          "title": "Keep Back Straight",
+          "description": "Sit with your back straight while studying or working and avoid slouching.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "10:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "wellness-p1-t2",
+          "title": "Shoulder Straightening",
+          "description": "Pull your shoulders back and keep them straight so they do not stay hunched from desk work.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "14:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "wellness-p1-t3",
+          "title": "Look at Far Distance Objects",
+          "description": "Look at far distance objects for at least 15 mins daily since nowadays we are exposed to screens so much.",
+          "durationMinutes": 15,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:00",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Hair Care and Calm Mind",
+      "tasks": [
+        {
+          "taskId": "wellness-p2-t1",
+          "title": "Early Morning Meditation",
+          "description": "Do meditation for 10 mins early morning to start the day calm and focused.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "06:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "wellness-p2-t2",
+          "title": "Daily Head-Down Hair Care",
+          "description": "For hair, keep your head gently downwards for 10 mins daily. Stop immediately if you feel dizzy or uneasy.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "19:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "wellness-p2-t3",
+          "title": "Deep Breathing When Overwhelmed",
+          "description": "Take a short break and do slow deep breathing whenever you feel overwhelmed during the day.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "21:00",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
