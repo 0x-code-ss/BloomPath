@@ -1,0 +1,95 @@
+{
+  "id": "study-focus-v1",
+  "title": "Study Focus Plan",
+  "category": "study",
+  "description": "A two-week routine to cut down phone distractions, stick to timed study blocks, and keep track of daily topics.",
+  "targetAudience": "Students who want to stay off their phones and finish readings on time",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general study-habit plan, not medical advice. Take short breaks away from screens to avoid eye strain, and see a doctor or counsellor if you deal with constant headaches, eye pain, or ongoing stress or anxiety.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Seven Days Without Phone Distractions",
+      "rewardBadge": "Phone Away"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Full Two-Week Routine Complete",
+      "rewardBadge": "Steady Reader"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Setting Up Your Study Space",
+      "tasks": [
+        {
+          "taskId": "study-focus-p1-t1",
+          "title": "Put Your Phone Away",
+          "description": "Clear clutter off your desk and leave your phone on silent in your bag or another room before opening your books.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "16:55",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "study-focus-p1-t2",
+          "title": "25-Minute Study Timer",
+          "description": "Set a timer for 25 minutes and work on one subject without checking messages or switching tabs.",
+          "durationMinutes": 25,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:00",
+          "equipmentNeeded": ["Timer", "Study materials"]
+        },
+        {
+          "taskId": "study-focus-p1-t3",
+          "title": "Weekday Study List",
+          "description": "Write down three specific chapters or problem sets to finish the next weekday before going to bed.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+          "recommendedTime": "21:30",
+          "equipmentNeeded": ["Notebook", "Pen"]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Longer Study Blocks",
+      "tasks": [
+        {
+          "taskId": "study-focus-p2-t1",
+          "title": "45-Minute Study Block",
+          "description": "Work on your hardest subject for 45 minutes straight before taking a 10-minute break.",
+          "durationMinutes": 45,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:30",
+          "equipmentNeeded": ["Timer", "Textbooks or laptop"]
+        },
+        {
+          "taskId": "study-focus-p2-t2",
+          "title": "Closed-Book Notes",
+          "description": "Close your notes and write down the main points you remember from your session on a blank sheet of paper.",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "18:30",
+          "equipmentNeeded": ["Blank paper", "Pen"]
+        },
+        {
+          "taskId": "study-focus-p2-t3",
+          "title": "Sunday Schedule Check",
+          "description": "Look over the topics you finished this week and adjust next week's study times around your classes.",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Sun"],
+          "recommendedTime": "20:00",
+          "equipmentNeeded": ["Notebook"]
+        }
+      ]
+    }
+  ]
+}
