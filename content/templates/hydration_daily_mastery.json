@@ -1,0 +1,95 @@
+{
+  "id": "hydration-daily-mastery-v1",
+  "title": "2-Week Daily Hydration Mastery",
+  "category": "hydration",
+  "description": "A practical 2-week hydration plan for students to build consistent water-intake habits around classes, meals, and study blocks.",
+  "targetAudience": "College students and desk workers who forget to drink water during busy days",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general daily hydration habit plan, not medical advice. Adjust fluid intake if you have kidney, heart, or electrolyte conditions.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Morning & Meal Anchors",
+      "rewardBadge": "Hydration Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "All-Day Steady Hydration",
+      "rewardBadge": "Hydration Master"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Anchor Water to Existing Routines",
+      "tasks": [
+        {
+          "taskId": "hydration-p1-t1",
+          "title": "Morning Glass on Waking",
+          "description": "Drink 250 ml of plain water within 15 minutes of waking up before checking your phone or having tea/coffee.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "07:30",
+          "equipmentNeeded": ["Water glass or bottle"]
+        },
+        {
+          "taskId": "hydration-p1-t2",
+          "title": "Pre-Lunch Refill & Sip",
+          "description": "Refill your desk bottle and drink 300 ml of water 15 minutes before lunch.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "12:45",
+          "equipmentNeeded": ["Reusable water bottle"]
+        },
+        {
+          "taskId": "hydration-p1-t3",
+          "title": "Afternoon Study Bottle Check",
+          "description": "Keep a filled bottle within arm's reach during afternoon classes or coding blocks and finish at least half by 5:00 PM.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "16:30",
+          "equipmentNeeded": ["Reusable water bottle"]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Balance Electrolytes & Evening Taper",
+      "tasks": [
+        {
+          "taskId": "hydration-p2-t1",
+          "title": "Post-Walk or Workout Rehydration",
+          "description": "Drink 300-400 ml of water slowly after any brisk walk, gym session, or warm commute.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sat"],
+          "recommendedTime": "18:30",
+          "equipmentNeeded": ["Reusable water bottle"]
+        },
+        {
+          "taskId": "hydration-p2-t2",
+          "title": "Swap One Sugary Drink for Water",
+          "description": "Replace one afternoon soda or packaged juice with plain or lemon-infused water.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "15:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "hydration-p2-t3",
+          "title": "Evening Hydration Taper",
+          "description": "Take your last full glass of water at least 60 minutes before bed so sleep is not interrupted.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "22:00",
+          "equipmentNeeded": ["Water glass"]
+        }
+      ]
+    }
+  ]
+}
