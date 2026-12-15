@@ -1,0 +1,95 @@
+{
+  "id": "fitness-stretching-v1",
+  "title": "2-Week Daily Stretching & Mobility Plan",
+  "category": "fitness",
+  "description": "A simple 2-week stretching routine to loosen up tight muscles from sitting all day and help my body recover faster after workouts.",
+  "targetAudience": "College students and beginners who sit at a desk a lot and want better flexibility",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is just my personal stretching routine, not medical advice. Stop right away if anything hurts, and talk to a doctor if you have an injury.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Stuck to Daily Stretching",
+      "rewardBadge": "Tightness Buster"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Completed Full 2-Week Stretch Plan",
+      "rewardBadge": "Flexible Mover"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Getting Loose & Fixing Posture",
+      "tasks": [
+        {
+          "taskId": "stretch-p1-t1",
+          "title": "Morning Back & Spine Wake-Up",
+          "description": "Get on the floor and do 8 slow cat-cow stretches plus a few easy torso twists so my back doesn't feel stiff after waking up.",
+          "durationMinutes": 8,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": ["Yoga Mat"]
+        },
+        {
+          "taskId": "stretch-p1-t2",
+          "title": "Afternoon Neck & Chest Break",
+          "description": "Stand in a doorway to stretch my chest for 30 seconds each side and slowly tilt my neck side to side after sitting at my laptop.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "15:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "stretch-p1-t3",
+          "title": "Evening Leg & Hip Stretch",
+          "description": "Do a kneeling lunge for my hips and sit on the floor to reach for my toes for 45 seconds per leg.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "20:00",
+          "equipmentNeeded": ["Yoga Mat"]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Deeper Stretches & Recovery",
+      "tasks": [
+        {
+          "taskId": "stretch-p2-t1",
+          "title": "Full-Body Lunge & Twist Flow",
+          "description": "Step into a deep lunge, twist my upper body toward my front knee, and straighten my leg to stretch my hamstrings for 5 reps each side.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": ["Yoga Mat"]
+        },
+        {
+          "taskId": "stretch-p2-t2",
+          "title": "Wrist, Forearm & Shoulder Relief",
+          "description": "Gently pull my fingers back to stretch my wrists after typing, then slide my arms up and down against a wall 10 times.",
+          "durationMinutes": 6,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "stretch-p2-t3",
+          "title": "Nighttime Hip & Lower-Back Relaxer",
+          "description": "Hold butterfly stretch, pigeon pose, and child's pose for a minute each to relax my hips and lower back before sleep.",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "20:30",
+          "equipmentNeeded": ["Yoga Mat", "Towel"]
+        }
+      ]
+    }
+  ]
+}
