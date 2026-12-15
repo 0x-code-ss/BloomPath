@@ -1,0 +1,95 @@
+{
+  "id": "nutrition-everyday-meals-v1",
+  "title": "2-Week Everyday Balanced Meals",
+  "category": "nutrition",
+  "description": "A practical 2-week plan to stop skipping breakfast, add simple fruit and protein to your plate, and cut back on mindless evening snacking.",
+  "targetAudience": "College students and busy beginners trying to eat more regularly without strict dieting",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general everyday eating habit plan, not medical or nutritionist advice. Adjust food choices for any allergies or intolerances, and consult a doctor or registered dietitian if you have diabetes, digestive issues, or specific dietary conditions.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Regular Meal Rhythm",
+      "rewardBadge": "Meal Anchor Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Balanced Plate Habit",
+      "rewardBadge": "Balanced Eater"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Consistent Meals & Mindful Eating",
+      "tasks": [
+        {
+          "taskId": "nutrition-p1-t1",
+          "title": "Eat a Simple Breakfast",
+          "description": "Have something quick within an hour of waking up—like oats, eggs, poha, toast, or a banana with peanut butter—instead of running on just tea or coffee.",
+          "durationMinutes": 15,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p1-t2",
+          "title": "One Screen-Free Meal",
+          "description": "Keep your phone face-down and pause videos during lunch so you can eat at a normal pace and notice when you actually feel full.",
+          "durationMinutes": 20,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "13:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p1-t3",
+          "title": "Afternoon Fruit or Raw Veg",
+          "description": "Add one whole fruit or a small bowl of sliced cucumber or carrots during your afternoon break before reaching for packaged snacks.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "16:30",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Smarter Plates & Snack Swaps",
+      "tasks": [
+        {
+          "taskId": "nutrition-p2-t1",
+          "title": "Add a Protein Source at Lunch",
+          "description": "Include at least one solid protein item on your main plate—such as dal, curd, paneer, eggs, sprouts, or chicken—alongside rice or roti.",
+          "durationMinutes": 15,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "13:15",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p2-t2",
+          "title": "Swap One Packaged Evening Snack",
+          "description": "Replace one weekday packet of chips or cream biscuits with roasted chana, makhana, peanuts, or mixed nuts kept at your desk.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+          "recommendedTime": "17:30",
+          "equipmentNeeded": ["Small snack container"]
+        },
+        {
+          "taskId": "nutrition-p2-t3",
+          "title": "Sunday Easy Staples Restock",
+          "description": "Spend 15 minutes picking up 3 or 4 low-effort staples for the week—like bananas, roasted nuts, curd, or oats—so you have decent options ready when hungry.",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Sun"],
+          "recommendedTime": "18:00",
+          "equipmentNeeded": ["Shopping list"]
+        }
+      ]
+    }
+  ]
+}
