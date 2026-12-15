@@ -1,0 +1,115 @@
+{
+  "id": "haircare-scalp-routine-v1",
+  "title": "2-Week Scalp & Hair Care Basics",
+  "category": "haircare",
+  "description": "A gentle 2-week routine to build healthy scalp hygiene, reduce heat and friction damage, and balance hair moisture.",
+  "targetAudience": "Students and beginners establishing a simple, low-damage hair and scalp care routine",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general hair and scalp hygiene habit plan, not medical advice. If you have persistent itching, severe flaking, scalp pain, or sudden hair shedding, consult a dermatologist or doctor.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Gentle Wash & Friction Reset",
+      "rewardBadge": "Gentle Care Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Scalp Balance & Overnight Protection",
+      "rewardBadge": "Healthy Scalp Steward"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Gentle Cleansing & Low-Friction Drying",
+      "tasks": [
+        {
+          "taskId": "haircare-p1-t1",
+          "title": "Lukewarm Scalp Wash",
+          "description": "Wash your scalp with lukewarm water and a mild shampoo lathered in your palms first, using gentle fingertip pressure instead of hot water or fingernails.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Thu", "Sun"],
+          "recommendedTime": "08:30",
+          "equipmentNeeded": ["Mild Shampoo"]
+        },
+        {
+          "taskId": "haircare-p1-t2",
+          "title": "Soft T-Shirt or Microfiber Blot Dry",
+          "description": "Gently squeeze and blot excess water from wet hair using a soft cotton t-shirt or microfiber towel rather than twisting or rubbing with a rough bath towel.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Thu", "Sun"],
+          "recommendedTime": "08:45",
+          "equipmentNeeded": ["Cotton T-Shirt or Microfiber Towel"]
+        },
+        {
+          "taskId": "haircare-p1-t3",
+          "title": "Ends-to-Roots Wide-Tooth Detangle",
+          "description": "Work through knots slowly from the bottom ends upward using a wide-tooth comb or fingers without yanking on wet, fragile strands.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "09:00",
+          "equipmentNeeded": ["Wide-Tooth Comb"]
+        },
+        {
+          "taskId": "haircare-p1-t4",
+          "title": "Heat-Free Air-Dry Session",
+          "description": "Skip flat irons and high-heat blow-drying after washing, letting hair air-dry naturally (or finish briefly on a cool setting held at least 15 cm away).",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Thu", "Sun"],
+          "recommendedTime": "09:10",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Scalp Circulation & Overnight Care",
+      "tasks": [
+        {
+          "taskId": "haircare-p2-t1",
+          "title": "5-Minute Fingertip Scalp Massage",
+          "description": "Use the soft pads of your fingers in slow circular motions across the crown, temples, and nape to relieve tension; stop if any area feels tender.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "21:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "haircare-p2-t2",
+          "title": "Mid-Length to Ends Conditioning",
+          "description": "Apply conditioner from ear level down to the ends after shampooing, avoiding heavy buildup directly on the scalp, and rinse thoroughly with cool-to-lukewarm water.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Thu", "Sun"],
+          "recommendedTime": "08:40",
+          "equipmentNeeded": ["Conditioner"]
+        },
+        {
+          "taskId": "haircare-p2-t3",
+          "title": "Clean Pillowcase & Loose Sleep Style",
+          "description": "Use a clean cotton or satin pillowcase and secure long hair in a loose, low braid or soft scrunchie before bed to avoid overnight friction and hairline tension.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Wed", "Sun"],
+          "recommendedTime": "22:30",
+          "equipmentNeeded": ["Clean Pillowcase"]
+        },
+        {
+          "taskId": "haircare-p2-t4",
+          "title": "Weekly Comb & Brush Wash",
+          "description": "Remove trapped hair from your comb or brush and wash it with mild soap and warm water so residue does not transfer back onto clean hair.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Sun"],
+          "recommendedTime": "18:00",
+          "equipmentNeeded": ["Mild Soap"]
+        }
+      ]
+    }
+  ]
+}
