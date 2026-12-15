@@ -1,0 +1,145 @@
+{
+  "id": "hydration-mastery-v1",
+  "title": "2-Week Hydration Mastery",
+  "category": "hydration",
+  "description": "A simple 2-week habit plan to hit your daily water target using timed reminders, a bottle routine, and food-based hydration.",
+  "targetAudience": "Students and beginners who forget to drink water through the day",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general hydration habit plan, not medical advice. People with kidney conditions, heart conditions, or on fluid-restricted diets should follow their doctor's guidance instead.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Bottle Anchor Habit",
+      "rewardBadge": "Hydration Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Full Daily Target",
+      "rewardBadge": "Hydration Master"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Build the Bottle Routine",
+      "tasks": [
+        {
+          "taskId": "hyd-p1-t1",
+          "title": "Morning Rehydration Glass",
+          "description": "Drink one full glass of water within 10 minutes of waking up, before tea or coffee.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "07:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "hyd-p1-t2",
+          "title": "Fill Your Bottle After Every Meal",
+          "description": "Keep one water bottle and refill it right after breakfast, lunch and dinner so you always have water within reach.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "08:30",
+          "equipmentNeeded": [
+            "water bottle"
+          ]
+        },
+        {
+          "taskId": "hyd-p1-t3",
+          "title": "One Glass Before Each Class",
+          "description": "Drink a glass of water before starting study or class so hydration is tied to something you already do.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "09:00",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Hit the Daily Target",
+      "tasks": [
+        {
+          "taskId": "hyd-p2-t1",
+          "title": "Track Your Glasses",
+          "description": "Mark each glass on a notebook or phone note so you can see how close you are to 8 glasses by evening.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "21:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "hyd-p2-t2",
+          "title": "Water With Every Snack",
+          "description": "Pair each snack or chai break with a glass of water instead of another caffeinated drink.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "16:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "hyd-p2-t3",
+          "title": "Hydrating Food Swap",
+          "description": "Add one water-rich food daily - cucumber, watermelon, oranges or curd - to support hydration without extra effort.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "13:00",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
