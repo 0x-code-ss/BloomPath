@@ -1,0 +1,95 @@
+{
+  "id": "nutrition-hostel-meals-v1",
+  "title": "2-Week Hostel Nutrition Reset",
+  "category": "nutrition",
+  "description": "A simple 2-week routine for hostel students to eat balanced mess meals, add protein and fruit, and cut down on late-night junk food.",
+  "targetAudience": "Hostel students depending on mess food and canteen snacks",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general healthy-eating habit plan, not medical or dietitian advice. If you have diabetes, allergies, eating disorders, or any medical condition, consult a doctor or registered dietitian before changing your diet.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Balanced Mess Plate",
+      "rewardBadge": "Mess Plate Builder"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Smart Snacking Routine",
+      "rewardBadge": "Hostel Nutrition Pro"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Fix the Basics",
+      "tasks": [
+        {
+          "taskId": "nutrition-p1-t1",
+          "title": "Protein in Every Mess Meal",
+          "description": "Add one protein item to lunch and dinner, such as dal, curd, paneer, egg, chicken, or sprouts, instead of only rice or roti.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "13:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p1-t2",
+          "title": "One Fruit a Day",
+          "description": "Eat one whole fruit like banana, apple, orange, or papaya instead of a packaged snack.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "11:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "nutrition-p1-t3",
+          "title": "No Skipping Breakfast",
+          "description": "Eat something within one hour of waking, even if it is only milk, oats, poha, or a banana before class.",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:30",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Cut Junk, Keep Energy",
+      "tasks": [
+        {
+          "taskId": "nutrition-p2-t1",
+          "title": "Replace One Junk Snack",
+          "description": "Swap one chips, biscuit, or instant-noodle snack with roasted chana, peanuts, makhana, or curd.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:00",
+          "equipmentNeeded": ["Roasted chana or peanuts"]
+        },
+        {
+          "taskId": "nutrition-p2-t2",
+          "title": "Water Before Meals",
+          "description": "Drink one glass of water 15 minutes before lunch and dinner to avoid overeating and stay hydrated.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "12:45",
+          "equipmentNeeded": ["Water bottle"]
+        },
+        {
+          "taskId": "nutrition-p2-t3",
+          "title": "Light Dinner Before 9 PM",
+          "description": "Finish dinner by 9 PM and avoid heavy fried food late at night so sleep and digestion stay better.",
+          "durationMinutes": 20,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "20:30",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
