@@ -1,0 +1,95 @@
+{
+  "id": "mental-mindful-breathing-reset-v1",
+  "title": "2-Week Mindful Breathing & Focus Reset",
+  "category": "mental",
+  "description": "A gentle 2-week structured breathing routine to lower daily stress, reset focus between study sessions, and build a calm evening wind-down habit.",
+  "targetAudience": "Students and beginners looking for simple, equipment-free stress and focus habits",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general relaxation and mindfulness habit plan, not medical or mental health advice. Stop immediately and consult a qualified healthcare professional if you feel dizzy, lightheaded, or short of breath.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Consistent Breath Anchor",
+      "rewardBadge": "Calm Cadence Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Focused Recovery Rhythm",
+      "rewardBadge": "Mindful Breathing Master"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Foundation & Cadence Control",
+      "tasks": [
+        {
+          "taskId": "breath-p1-t1",
+          "title": "5-Minute Morning 4-4-4-4 Box Breathing",
+          "description": "Sit upright, inhale gently through your nose for 4 seconds, hold for 4 seconds, exhale smoothly for 4 seconds, and pause for 4 seconds.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "breath-p1-t2",
+          "title": "Pre-Study Physiological Sigh Reset",
+          "description": "Take two quick nasal inhales back-to-back followed by one long, unforced exhale through the mouth before starting a study block.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "14:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "breath-p1-t3",
+          "title": "Afternoon Nasal Breathing & Posture Check",
+          "description": "Drop your shoulders away from your ears, unclench your jaw, and practice quiet nasal-only breathing with a steady rhythm.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "17:30",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Stress Recovery & Evening Wind-Down",
+      "tasks": [
+        {
+          "taskId": "breath-p2-t1",
+          "title": "Extended Exhale (4-6) Recovery Session",
+          "description": "Inhale calmly through the nose for 4 seconds and exhale steadily for 6 seconds to slow your pace after long screen or class hours.",
+          "durationMinutes": 6,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "18:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "breath-p2-t2",
+          "title": "Diaphragmatic Belly Breathing & Body Scan",
+          "description": "Rest one hand on your abdomen and breathe slowly so your belly rises gently on each inhale while relaxing your forehead, neck, and hands.",
+          "durationMinutes": 8,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "21:00",
+          "equipmentNeeded": ["Timer"]
+        },
+        {
+          "taskId": "breath-p2-t3",
+          "title": "4-7-8 Bedtime Wind-Down Cycles",
+          "description": "In dim lighting without screens, complete slow cycles of a 4-second nasal inhale, gentle 7-second hold, and 8-second exhale before sleep.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "22:30",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
