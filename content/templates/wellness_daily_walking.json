@@ -1,0 +1,95 @@
+{
+  "id": "wellness-daily-walking-v1",
+  "title": "a two week daily walking challenge",
+  "category": "wellness",
+  "description": "building a regular walking habit to make my body active and fresh.",
+  "targetAudience": "Students and beginners with sedentary lifestyle",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "this is not medical advice ..avoid if it start paining or dizziness and go for medical advice",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Establish a regular walking habit",
+      "rewardBadge": "Beginner walker"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Improve walking consistency",
+      "rewardBadge": "Walking champion"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Gentle morning walk",
+      "tasks": [
+        {
+          "taskId": "walk-p1-t1",
+          "title": "Morning walk",
+          "description": "wake up early and start a milestone for walking with a constant speed",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "walk-p1-t2",
+          "title": "Afternoon walking break",
+          "description": "take a break at afternoon from work and go for a 5 min walk.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "14:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "walk-p1-t3",
+          "title": "Record progress",
+          "description": "record your hear beats,walking distance,blood pressure and measure your time for a distance",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "23:00",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Maintaining the habit",
+      "tasks": [
+        {
+          "taskId": "walk-p2-t1",
+          "title": "Longer morning walk",
+          "description": "target a long distance milestone",
+          "durationMinutes": 10,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "07:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "walk-p2-t2",
+          "title": "Relaxed evening walk",
+          "description": "dont target anything just walk freely in green environment like park or garden",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "18:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "walk-p2-t3",
+          "title": "Weekly progress review",
+          "description": "now start measuring your weekely progress like walking distance , blood pressure , timing ,health.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Sun"],
+          "recommendedTime": "22:45",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
