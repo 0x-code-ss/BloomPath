@@ -2,7 +2,7 @@
   "id": "mental-evening-journaling-v1",
   "title": "2 Weeks of Evening Journaling",
   "category": "mental",
-  "description": "Start with one sentence about your day. In the second week, use your notes to choose a small change to try between classes or after studying.",
+  "description": "Spend two minutes each evening recording a moment from campus life. On Sunday, pick one moment you enjoyed. Next week, try making room for it again and use your journal to decide what fits your schedule.",
   "targetAudience": "Students who want to keep a journal but have only a few minutes in the evening",
   "estimatedDurationWeeks": 2,
   "safetyDisclaimer": "This is a general wellness activity, not medical advice or a substitute for mental health care. Skip any prompt that feels uncomfortable. Stop if writing brings up distress. Keep your notes private and leave out identifying details.",
@@ -25,8 +25,8 @@
       "tasks": [
         {
           "taskId": "mental-journal-p1-t1",
-          "title": "Pick a time and a private place",
-          "description": "Choose a notebook or a private note on your phone. Pick an evening cue, like putting away your books, and write it at the top of the first page. If you share a device, use paper instead.",
+          "title": "Set up your first page",
+          "description": "Open a notebook or a private note on your phone. Write the date and pair journal time with something you already do each evening. For example, ‘After I pack my bag for tomorrow, I’ll write one line at my desk.’ Keep the page somewhere private.",
           "durationMinutes": 3,
           "frequency": "specific_days",
           "dayOfWeek": ["Mon"],
@@ -36,7 +36,7 @@
         {
           "taskId": "mental-journal-p1-t2",
           "title": "Write one sentence about today",
-          "description": "Date the entry and finish the sentence ‘Today I noticed…’ with one ordinary detail, such as the empty courtyard after class. One line is enough. If you miss a day, start with today.",
+          "description": "Write the date and one thing you saw, heard or did. A Monday entry might read, ‘After lunch I sat on the courtyard bench and watched two sparrows fight over a crumb.’ On Tuesday it might be, ‘I hummed the same song all the way back from the library.’ If you miss a day, skip the catch-up and write about today.",
           "durationMinutes": 2,
           "frequency": "daily",
           "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
@@ -46,7 +46,7 @@
         {
           "taskId": "mental-journal-p1-t3",
           "title": "Mark a moment worth repeating",
-          "description": "Look back over a few entries you feel comfortable reading. Star one moment you would enjoy again and jot down what made it possible. If nothing stands out, write down something you would like to try.",
+          "description": "Read three entries, or as many as you have. Put a star beside a moment you would enjoy again and add a note about what made it possible. For example, ‘I liked sitting outside on Monday. I had ten minutes before lab because I’d packed my bag the night before.’",
           "durationMinutes": 3,
           "frequency": "specific_days",
           "dayOfWeek": ["Sun"],
@@ -62,7 +62,7 @@
         {
           "taskId": "mental-journal-p2-t1",
           "title": "Make a five-minute plan",
-          "description": "Turn your starred moment or a new idea into a plan for tomorrow. Write when and where you will try it. For example, ‘After lunch, I’ll spend five minutes sketching at my desk.’ Pick something that fits your day and costs nothing.",
+          "description": "Choose a five-minute break based on your starred entry. Write down a time, a place and a backup. For example, ‘Tomorrow after lunch I’ll sit on the courtyard bench for five minutes. If it rains, I’ll take the window seat in the canteen.’",
           "durationMinutes": 3,
           "frequency": "specific_days",
           "dayOfWeek": ["Mon"],
@@ -72,7 +72,7 @@
         {
           "taskId": "mental-journal-p2-t2",
           "title": "Try the plan during a break",
-          "description": "Spend up to five minutes on the activity you chose. Try it again later in the week if you enjoyed it. If the timing clashes with class or rest, move it to another break or skip it.",
+          "description": "Take the break you planned and notice one detail to write about tonight. On the courtyard bench, for example, listen for a familiar sound or watch where the birds land. On Thursday and Saturday, try a different spot or time if the first one felt rushed. Skip the break if it would make you late.",
           "durationMinutes": 5,
           "frequency": "specific_days",
           "dayOfWeek": ["Tue", "Thu", "Sat"],
@@ -82,7 +82,7 @@
         {
           "taskId": "mental-journal-p2-t3",
           "title": "Decide what to keep",
-          "description": "Write two short lines about the break. What happened? What would you keep or change next time? If you skipped it, note what got in the way. On Saturday, circle one idea you want to carry into next week.",
+          "description": "Write one line about the break and one about what you’d change. For example, ‘The bench was busy at lunch, so I kept checking the time. On Thursday I’ll go after lab instead.’ On Saturday, compare your entries and choose one routine to keep, such as ‘I’ll take five minutes outside after my last class on Thursdays.’",
           "durationMinutes": 3,
           "frequency": "specific_days",
           "dayOfWeek": ["Tue", "Thu", "Sat"],
