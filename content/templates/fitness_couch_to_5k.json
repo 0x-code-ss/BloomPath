@@ -1,0 +1,115 @@
+{
+  "id": "fitness-couch-to-5k-v1",
+  "title": "8-Week Couch to 5K",
+  "category": "fitness",
+  "description": "A beginner-friendly run-walk progression that takes you from the couch to jogging 5 kilometres continuously over eight weeks.",
+  "targetAudience": "Complete beginners and students starting a running habit",
+  "estimatedDurationWeeks": 8,
+  "safetyDisclaimer": "This is a general fitness plan, not medical advice. If you have joint, heart, or respiratory conditions, consult a doctor before starting.",
+  "milestones": [
+    {
+      "weekNumber": 4,
+      "title": "First Continuous Jog",
+      "rewardBadge": "Off the Couch"
+    },
+    {
+      "weekNumber": 8,
+      "title": "5K Finished",
+      "rewardBadge": "5K Runner"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Weeks 1-4: Walk-Jog Intervals",
+      "tasks": [
+        {
+          "taskId": "c25k-p1-t1",
+          "title": "Week 1: 20-Minute Walk-Jog",
+          "description": "Warm up with a 5-minute walk, then alternate 1 minute of easy jogging with 2 minutes of walking for 20 minutes, then cool down.",
+          "durationMinutes": 30,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        },
+        {
+          "taskId": "c25k-p1-t2",
+          "title": "Week 2: Longer Jog Intervals",
+          "description": "Increase to 90 seconds jogging / 90 seconds walking intervals for 24 minutes total after a warm-up walk.",
+          "durationMinutes": 35,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        },
+        {
+          "taskId": "c25k-p1-t3",
+          "title": "Week 3: Half-and-Half Intervals",
+          "description": "Alternate 3 minutes jogging with 1 minute walking for 28 minutes. Focus on an easy, conversational pace.",
+          "durationMinutes": 38,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        },
+        {
+          "taskId": "c25k-p1-t4",
+          "title": "Week 4: Longest Interval Session",
+          "description": "Alternate 5 minutes jogging with 1 minute walking for 30 minutes. This is your longest continuous effort so far.",
+          "durationMinutes": 40,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Weeks 5-8: Building Continuous Distance",
+      "tasks": [
+        {
+          "taskId": "c25k-p2-t1",
+          "title": "Week 5: Jog-Walk-Jog Blocks",
+          "description": "Jog for 8 minutes, walk 2 minutes, repeat twice. Finish with a 10-minute cool-down walk.",
+          "durationMinutes": 40,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        },
+        {
+          "taskId": "c25k-p2-t2",
+          "title": "Week 6: Continuous 15-Minute Jog",
+          "description": "After a warm-up, jog continuously for 15 minutes at an easy pace, then walk to cool down.",
+          "durationMinutes": 30,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        },
+        {
+          "taskId": "c25k-p2-t3",
+          "title": "Week 7: Continuous 20-Minute Jog",
+          "description": "Extend the continuous jog to 20 minutes. Keep the pace conversational; you should be able to speak in short sentences.",
+          "durationMinutes": 35,
+          "frequency": "3 times per week",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "07:00",
+          "equipmentNeeded": ["Running shoes"]
+        },
+        {
+          "taskId": "c25k-p2-t4",
+          "title": "Week 8: Your First 5K",
+          "description": "Run or jog 5 kilometres continuously (about 30-40 minutes). Walk breaks are allowed if needed — finishing is the goal.",
+          "durationMinutes": 40,
+          "frequency": "2 times per week",
+          "dayOfWeek": ["Sat", "Sun"],
+          "recommendedTime": "06:30",
+          "equipmentNeeded": ["Running shoes"]
+        }
+      ]
+    }
+  ]
+}
