@@ -1,0 +1,95 @@
+{
+  "id": "mental-evening-journaling-v1",
+  "title": "2 Weeks of Evening Journaling",
+  "category": "mental",
+  "description": "Spend two minutes each evening recording a moment from campus life. On Sunday, pick one moment you enjoyed. Next week, try making room for it again and use your journal to decide what fits your schedule.",
+  "targetAudience": "Students who want to keep a journal but have only a few minutes in the evening",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general wellness activity, not medical advice or a substitute for mental health care. Skip any prompt that feels uncomfortable. Stop if writing brings up distress. Keep your notes private and leave out identifying details.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Write three one-sentence entries",
+      "rewardBadge": "First Pages"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Try one small change and record how it went",
+      "rewardBadge": "From Page to Practice"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Notice one moment each evening",
+      "tasks": [
+        {
+          "taskId": "mental-journal-p1-t1",
+          "title": "Set up your first page",
+          "description": "Open a notebook or a private note on your phone. Write the date and pair journal time with something you already do each evening. For example, ‘After I pack my bag for tomorrow, I’ll write one line at my desk.’ Keep the page somewhere private.",
+          "durationMinutes": 3,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon"],
+          "recommendedTime": "20:25",
+          "equipmentNeeded": ["Notebook and pen or private notes app"]
+        },
+        {
+          "taskId": "mental-journal-p1-t2",
+          "title": "Write one sentence about today",
+          "description": "Write the date and one thing you saw, heard or did. A Monday entry might read, ‘After lunch I sat on the courtyard bench and watched two sparrows fight over a crumb.’ On Tuesday it might be, ‘I hummed the same song all the way back from the library.’ If you miss a day, skip the catch-up and write about today.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "20:30",
+          "equipmentNeeded": ["Notebook and pen or private notes app"]
+        },
+        {
+          "taskId": "mental-journal-p1-t3",
+          "title": "Mark a moment worth repeating",
+          "description": "Read three entries, or as many as you have. Put a star beside a moment you would enjoy again and add a note about what made it possible. For example, ‘I liked sitting outside on Monday. I had ten minutes before lab because I’d packed my bag the night before.’",
+          "durationMinutes": 3,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Sun"],
+          "recommendedTime": "20:35",
+          "equipmentNeeded": ["Notebook and pen or private notes app"]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Try an idea from your notes",
+      "tasks": [
+        {
+          "taskId": "mental-journal-p2-t1",
+          "title": "Make a five-minute plan",
+          "description": "Choose a five-minute break based on your starred entry. Write down a time, a place and a backup. For example, ‘Tomorrow after lunch I’ll sit on the courtyard bench for five minutes. If it rains, I’ll take the window seat in the canteen.’",
+          "durationMinutes": 3,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon"],
+          "recommendedTime": "20:30",
+          "equipmentNeeded": ["Notebook and pen or private notes app"]
+        },
+        {
+          "taskId": "mental-journal-p2-t2",
+          "title": "Try the plan during a break",
+          "description": "Take the break you planned and notice one detail to write about tonight. On the courtyard bench, for example, listen for a familiar sound or watch where the birds land. On Thursday and Saturday, try a different spot or time if the first one felt rushed. Skip the break if it would make you late.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Tue", "Thu", "Sat"],
+          "recommendedTime": "13:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "mental-journal-p2-t3",
+          "title": "Decide what to keep",
+          "description": "Write one line about the break and one about what you’d change. For example, ‘The bench was busy at lunch, so I kept checking the time. On Thursday I’ll go after lab instead.’ On Saturday, compare your entries and choose one routine to keep, such as ‘I’ll take five minutes outside after my last class on Thursdays.’",
+          "durationMinutes": 3,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Tue", "Thu", "Sat"],
+          "recommendedTime": "20:30",
+          "equipmentNeeded": ["Notebook and pen or private notes app"]
+        }
+      ]
+    }
+  ]
+}
