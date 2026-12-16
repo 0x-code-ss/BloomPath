@@ -1,0 +1,156 @@
+{
+  "id": "skincare-acne-safe-routine-v1",
+  "title": "2-Week Acne-Safe Skincare Reset",
+  "category": "skincare",
+  "description": "A gentle, budget-friendly 2-week skincare routine focused on barrier repair, consistent cleansing, sun protection, and avoiding common pore-clogging habits.",
+  "targetAudience": "Students and beginners dealing with mild breakouts or oily skin",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general daily skincare habit guide, not medical or dermatological advice. If you have painful cystic acne, scarring, or persistent skin irritation, consult a dermatologist.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Gentle Cleansing Foundation",
+      "rewardBadge": "Barrier Protector"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Consistent Sun & Hygiene Routine",
+      "rewardBadge": "Clear Routine Builder"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Basic Wash, Moisturize & Hands Off",
+      "tasks": [
+        {
+          "taskId": "skincare-p1-t1",
+          "title": "Gentle Morning Cleanse & Moisturizer",
+          "description": "Wash your face with lukewarm water and a mild, fragrance-free cleanser for 30 seconds, then apply a light non-comedogenic moisturizer.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": [
+            "Gentle cleanser",
+            "Non-comedogenic moisturizer"
+          ]
+        },
+        {
+          "taskId": "skincare-p1-t2",
+          "title": "Broad-Spectrum Sunscreen Application",
+          "description": "Apply two fingers worth of SPF 30+ non-comedogenic sunscreen to your face and neck 15 minutes before stepping outdoors.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "08:15",
+          "equipmentNeeded": [
+            "SPF 30+ sunscreen"
+          ]
+        },
+        {
+          "taskId": "skincare-p1-t3",
+          "title": "Nighttime Cleanse & No-Picking Check",
+          "description": "Wash off sweat, oil, and sunscreen before bed with a gentle cleanser and avoid popping or touching active blemishes.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "22:30",
+          "equipmentNeeded": [
+            "Gentle cleanser",
+            "Clean face towel"
+          ]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Hygiene Habits & Routine Consistency",
+      "tasks": [
+        {
+          "taskId": "skincare-p2-t1",
+          "title": "Morning Cleanse, Moisturize & SPF",
+          "description": "Complete your 3-step morning routine (cleanse, moisturize, SPF 30+) without skipping or adding harsh scrubs.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": [
+            "Gentle cleanser",
+            "Non-comedogenic moisturizer",
+            "SPF 30+ sunscreen"
+          ]
+        },
+        {
+          "taskId": "skincare-p2-t2",
+          "title": "Swap Pillowcase & Wipe Phone Screen",
+          "description": "Put on a fresh pillowcase and clean your phone screen with a microfiber cloth to reduce oil and bacteria transfer onto your cheeks.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": [
+            "Mon",
+            "Thu"
+          ],
+          "recommendedTime": "20:00",
+          "equipmentNeeded": [
+            "Clean pillowcase",
+            "Microfiber cloth"
+          ]
+        },
+        {
+          "taskId": "skincare-p2-t3",
+          "title": "Post-Sweat Rinse & Night Moisturize",
+          "description": "Rinse your face after sports or heavy sweating, and finish your evening with a gentle cleanse and lightweight moisturizer.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "22:30",
+          "equipmentNeeded": [
+            "Gentle cleanser",
+            "Non-comedogenic moisturizer"
+          ]
+        }
+      ]
+    }
+  ]
+}
