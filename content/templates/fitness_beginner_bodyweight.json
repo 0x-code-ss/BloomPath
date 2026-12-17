@@ -1,0 +1,95 @@
+{
+  "id": "fitness-beginner-bodyweight-v1",
+  "title": "2-Week Beginner Bodyweight Strength Plan",
+  "category": "fitness",
+  "description": "A no-gym 2-week plan to build a real strength habit at home with squats, push-ups, and planks — starting with easy form practice and finishing with a proper full-body circuit.",
+  "targetAudience": "Students and complete beginners who want to start strength training at home with zero equipment",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general fitness habit plan, not medical advice. Warm up first, keep every rep slow and under control, and stop immediately if you feel sharp pain, dizziness, or chest discomfort. If you have a heart condition, a joint or back injury, or any chronic health issue, talk to a doctor before starting.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Form Foundation Locked In",
+      "rewardBadge": "First Rep Rookie"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Completed the Full-Body Circuit Ladder",
+      "rewardBadge": "Strength Spark"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Learn the Moves, Not the Burn",
+      "tasks": [
+        {
+          "taskId": "bodyweight-p1-t1",
+          "title": "Form Practice Circuit (Chair Squats, Incline Push-Ups, Knee Plank)",
+          "description": "Do 2 easy rounds of 8 chair squats, 6 incline push-ups on a counter, and a 20-second plank on your knees. Rest 60 seconds between rounds. Focus on slow, clean reps, not speed.",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "18:00",
+          "equipmentNeeded": ["Exercise mat", "Sturdy chair"]
+        },
+        {
+          "taskId": "bodyweight-p1-t2",
+          "title": "5-Minute Morning Mobility Wake-Up",
+          "description": "Right after waking up, do gentle neck rolls, shoulder circles, hip circles, and 5 slow cat-cow stretches to loosen up before class.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "07:15",
+          "equipmentNeeded": ["Exercise mat"]
+        },
+        {
+          "taskId": "bodyweight-p1-t3",
+          "title": "2-Minute Evening Rep Log",
+          "description": "Write down what you did today, how sore you feel from 1 to 10, and one thing to fix tomorrow. If soreness stays above 7 for two days, take an extra rest day.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "21:30",
+          "equipmentNeeded": ["Notebook", "Pen"]
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Build the Full-Body Circuit",
+      "tasks": [
+        {
+          "taskId": "bodyweight-p2-t1",
+          "title": "Full-Body Strength Circuit (3 Rounds)",
+          "description": "Do 3 rounds of 10 bodyweight squats, 8 push-ups (drop to incline when form slips), 6 reverse lunges per leg, and a 25-second plank. Rest 90 seconds between rounds.",
+          "durationMinutes": 20,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "18:00",
+          "equipmentNeeded": ["Exercise mat"]
+        },
+        {
+          "taskId": "bodyweight-p2-t2",
+          "title": "10-Minute Active Recovery Walk",
+          "description": "On non-strength days, take an easy-paced walk to flush out soreness and keep the habit alive. You should be able to talk normally the whole time.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Tue", "Thu", "Sat"],
+          "recommendedTime": "18:30",
+          "equipmentNeeded": ["Water bottle"]
+        },
+        {
+          "taskId": "bodyweight-p2-t3",
+          "title": "Weekend Progress Test & Week-3 Plan",
+          "description": "Count your best-form max push-ups and squats, compare them with week 1, and write your week 3 target. Add reps slowly — about 2 per week is plenty.",
+          "durationMinutes": 10,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Sun"],
+          "recommendedTime": "11:00",
+          "equipmentNeeded": ["Exercise mat", "Notebook"]
+        }
+      ]
+    }
+  ]
+}
