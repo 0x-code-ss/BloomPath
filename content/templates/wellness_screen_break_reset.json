@@ -1,0 +1,93 @@
+{
+  "id": "wellness_screen_break_reset",
+  "title": "Digital Eye Strain & Screen Break Reset",
+  "category": "wellness",
+  "estimatedDurationWeeks": 3,
+  "safetyDisclaimer": "This wellness pathway provides general educational and habit-building tips for screen time routines and is not medical or optometric advice. It does not diagnose, treat, or prevent eye conditions. Consult an optometrist or healthcare professional if you experience persistent eye pain, vision changes, double vision, severe headaches, or eye discharge.",
+  "milestones": [
+    {
+      "week": 1,
+      "goal": "Notice screen-heavy blocks and build short visual rest breaks during study or work sessions."
+    },
+    {
+      "week": 2,
+      "goal": "Improve screen distance, glare control, and regular blinking habits on busy days."
+    },
+    {
+      "week": 3,
+      "goal": "Keep a steady pre-bed screen wind-down and weekly screen-habit check-in."
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Micro-Breaks & Workspace Setup",
+      "durationWeeks": 2,
+      "tasks": [
+        {
+          "id": "wsbr-1",
+          "title": "Distant gaze micro-break",
+          "description": "Look away from your screen at an object roughly 20 feet (about 6 meters) or further away for 20 seconds during screen blocks.",
+          "durationMinutes": 1,
+          "frequency": "Every 20 to 30 minutes of screen use",
+          "safetyNote": "If focusing far away feels blurry or strained, relax your gaze gently without squinting or forcing focus."
+        },
+        {
+          "id": "wsbr-2",
+          "title": "Conscious blink and eye-rest pause",
+          "description": "Close your eyes gently or do a few slow, full blinks during natural pauses between reading, coding, or scrolling.",
+          "durationMinutes": 2,
+          "frequency": "Daily",
+          "safetyNote": "Avoid rubbing your eyes with unwashed hands or pressing firmly on your eyelids."
+        },
+        {
+          "id": "wsbr-3",
+          "title": "Screen distance and brightness check",
+          "description": "Position your monitor or laptop about an arm's length away with text scaled comfortably and brightness matched to room lighting.",
+          "durationMinutes": 5,
+          "frequency": "3 times per week",
+          "safetyNote": "Adjust display settings gradually so text stays sharp without harsh glare or overly dim contrast."
+        },
+        {
+          "id": "wsbr-4",
+          "title": "Glare and reflection adjustment",
+          "description": "Tilt your screen slightly or shift seating angle to reduce bright window or overhead lamp reflections on the display.",
+          "durationMinutes": 5,
+          "frequency": "Twice per week",
+          "safetyNote": "Avoid working in a pitch-dark room while staring at a bright screen; keep gentle ambient light on."
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Off-Screen Recovery & Weekly Rhythm",
+      "durationWeeks": 1,
+      "tasks": [
+        {
+          "id": "wsbr-5",
+          "title": "Screen-free walk or stretch break",
+          "description": "Step away from phones, tablets, and monitors for a short walk indoors or outside or light shoulder and neck movement.",
+          "durationMinutes": 10,
+          "frequency": "Daily",
+          "safetyNote": "Keep movements slow and comfortable, and choose a well-lit, obstacle-free path if walking."
+        },
+        {
+          "id": "wsbr-6",
+          "title": "Evening screen wind-down buffer",
+          "description": "Set screens aside or switch to low-brightness reading or audio wind-down before going to sleep.",
+          "durationMinutes": 30,
+          "frequency": "Daily",
+          "safetyNote": "If you use night mode or warm display tint, keep it comfortable rather than so dark that you strain to read."
+        },
+        {
+          "id": "wsbr-7",
+          "title": "Weekly screen habit reflection",
+          "description": "Review which days had long uninterrupted screen stretches and plan simple break reminders for the coming week.",
+          "durationMinutes": 10,
+          "frequency": "Once per week",
+          "safetyNote": "Treat missed breaks as normal feedback rather than a setback, and ease back in at your own pace."
+        }
+      ]
+    }
+  ]
+}
