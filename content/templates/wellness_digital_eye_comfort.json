@@ -1,0 +1,151 @@
+{
+  "id": "digital-eye-comfort-v1",
+  "title": "2-Week Digital Eye Comfort Routine",
+  "category": "wellness",
+  "description": "A beginner-friendly two-week routine for building more comfortable screen habits through regular breaks, practical display adjustments, and a healthier workspace setup.",
+  "targetAudience": "Students and people who spend several hours a day using computers, phones, or tablets",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This pathway provides general screen-use and workspace habits, not medical advice or treatment for an eye condition. Stop any activity that causes discomfort. If eye pain, blurred vision, headaches, or other symptoms persist or worsen, seek advice from an eye-care professional.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Build Comfortable Screen Habits",
+      "rewardBadge": "Screen Break Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Make Eye-Friendly Habits Consistent",
+      "rewardBadge": "Digital Comfort Champion"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Set Up Your Screen Routine",
+      "tasks": [
+        {
+          "taskId": "eye-p1-t1",
+          "title": "Practice the 20-20-20 Break",
+          "description": "After each 20 minutes of near-screen work, look at an object about 20 feet away for at least 20 seconds. Use a gentle reminder if you tend to lose track of time.",
+          "durationMinutes": 1,
+          "frequency": "every_20_minutes",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "during_screen_use",
+          "equipmentNeeded": [],
+          "safetyNotes": "Look comfortably into the distance; do not strain to focus on a particular object. This habit does not replace professional eye care."
+        },
+        {
+          "taskId": "eye-p1-t2",
+          "title": "Check Screen Distance and Height",
+          "description": "Position your main screen roughly an arm's length away, with the top of the display at or slightly below eye level. Adjust the setup so your neck and shoulders can stay relaxed.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "before_first_screen_session",
+          "equipmentNeeded": [],
+          "safetyNotes": "Treat the distance and height as starting points, not strict measurements. Choose a position that feels comfortable and allows readable text."
+        },
+        {
+          "taskId": "eye-p1-t3",
+          "title": "Adjust Text Size and Display Brightness",
+          "description": "Increase text size if you find yourself leaning toward the screen. Set brightness to a comfortable level that suits the room rather than making the display much brighter or darker than its surroundings.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "before_first_screen_session",
+          "equipmentNeeded": [],
+          "safetyNotes": "Avoid settings that make you squint or cause discomfort. There is no single brightness setting that works for everyone."
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Make Comfortable Habits Stick",
+      "tasks": [
+        {
+          "taskId": "eye-p2-t1",
+          "title": "Take a Short Movement Break",
+          "description": "Step away from your screen, stand up, and walk or gently stretch for a few minutes. If you cannot leave your desk, turn away from the display and relax your posture.",
+          "durationMinutes": 5,
+          "frequency": "every_60_minutes",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "during_long_screen_sessions",
+          "equipmentNeeded": [],
+          "safetyNotes": "Keep movements gentle and within a comfortable range. Skip any stretch that causes pain, dizziness, or discomfort."
+        },
+        {
+          "taskId": "eye-p2-t2",
+          "title": "Remember to Blink Naturally",
+          "description": "During screen breaks, relax your face and make a few slow, natural, complete blinks. Return to normal blinking without forcing or repeatedly squeezing your eyes shut.",
+          "durationMinutes": 1,
+          "frequency": "hourly_during_screen_use",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "during_screen_breaks",
+          "equipmentNeeded": [],
+          "safetyNotes": "Do not press or rub your eyes. Stop if the activity feels uncomfortable; persistent dryness or irritation should be discussed with an eye-care professional."
+        },
+        {
+          "taskId": "eye-p2-t3",
+          "title": "Reduce Glare Around Your Workspace",
+          "description": "Check for reflections from windows or lamps on your display. Move the screen or adjust nearby lighting where practical, and keep the screen clean using the manufacturer's recommended method.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "recommendedTime": "before_long_screen_sessions",
+          "equipmentNeeded": [
+            "Soft screen-cleaning cloth if recommended for the device"
+          ],
+          "safetyNotes": "Do not spray liquid directly onto a screen or use household cleaners unless the device manufacturer says they are safe. Keep the workspace adequately lit."
+        }
+      ]
+    }
+  ]
+}
