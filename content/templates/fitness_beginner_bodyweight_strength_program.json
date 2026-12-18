@@ -1,0 +1,219 @@
+
+{
+  "id": "beginner-bodyweight-strength-v1",
+  "title": "Beginner Bodyweight Strength Program",
+  "category": "fitness",
+  "description": "A simple 8-week program for anyone who wants to get started with bodyweight training. It begins with basic movements and gradually introduces more challenging exercises, helping beginners build strength, confidence and better movement control at their own pace.",
+  "targetAudience": "Anyone who is new to bodyweight training and wants to build foundational strength through simple, beginner-friendly exercises.",
+  "estimatedDurationWeeks": 8,
+  "safetyDisclaimer": "This program is designed for beginners, so take your time and focus on learning the movements correctly rather than rushing. Listen to your body and choose exercise variations that feel manageable for you. Take breaks whenever you need them, and don't push through pain or discomfort. If you have an injury or any health concerns, it's best to check with a healthcare professional before starting. This program provides general fitness guidance and is not a substitute for medical advice.",
+  "weeklySchedule": {
+    "workoutDays": ["Mon", "Wed", "Fri"],
+    "restDays": ["Tue", "Thu", "Sun"],
+    "optionalActivityDay": {
+      "day": "Sat",
+      "activity": "Optional relaxed walking or gentle stretching.",
+      "durationMinutes": 10,
+      "note": "This activity is completely optional. It is also fine to take a full rest day."
+    }
+  },
+  "milestones": [
+    {
+      "weekNumber": 4,
+      "title": "Foundation Complete",
+      "rewardBadge": "Form & Control"
+    },
+    {
+      "weekNumber": 8,
+      "title": "Strength Milestone",
+      "rewardBadge": "Strength & Stability"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Foundation & Form",
+      "description": "Start with the basics and give yourself time to get comfortable with each movement. The goal is to learn proper form, build confidence and develop a routine you can follow consistently. Don't rush through the exercises; focus on doing them comfortably and correctly.",
+      "weeks": "1-4",
+      "tasks": [
+        {
+          "taskId": "warmup-p1-t1",
+          "title": "5-Minute Warm-Up",
+          "description": "Complete this warm-up before starting your workout. March gently in place, do arm circles, shoulder rolls, hip circles, easy squats and ankle rotations.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": [],
+          "safetyNote": "Keep all movements gentle and controlled. Avoid forcing any stretch or movement."
+        },
+        {
+          "taskId": "chair_squat-p1-t2",
+          "title": "Chair Squats",
+          "description": "Stand in front of a sturdy chair, lower yourself slowly until you lightly touch the seat, and stand back up. Keep your feet steady and move at a comfortable pace.",
+          "durationMinutes": 5,
+          "sets": 2,
+          "repetitions": 8,
+          "restBetweenSets": "60-90 seconds",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After warm-up",
+          "equipmentNeeded": ["Sturdy chair"],
+          "safetyNote": "Use a stable chair that will not slide. Keep your knees comfortable and avoid dropping onto the seat."
+        },
+        {
+          "taskId": "wall_pushup-p1-t3",
+          "title": "Wall Push-Ups",
+          "description": "Stand facing a wall with your hands placed at shoulder height. Slowly bend your elbows to bring your chest closer to the wall, then gently push yourself back.",
+          "durationMinutes": 5,
+          "sets": 2,
+          "repetitions": 8,
+          "restBetweenSets": "60-90 seconds",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After chair squats",
+          "equipmentNeeded": ["wall"],
+          "safetyNote": "Keep your body in a comfortable straight line and avoid locking your elbows."
+        },
+        {
+          "taskId": "glute_bridge-p1-t4",
+          "title": "Glute Bridges",
+          "description": "Lie on your back with your knees bent and feet on the floor. Gently lift your hips, pause briefly, and lower them slowly.",
+          "durationMinutes": 5,
+          "sets": 2,
+          "repetitions": 8,
+          "restBetweenSets": "60-90 seconds",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After wall push-ups",
+          "equipmentNeeded": ["Exercise mat or comfortable floor"],
+          "safetyNote": "Avoid arching your lower back. Lift only as high as feels comfortable."
+        },
+        {
+          "taskId": "bird_dog-p1-t5",
+          "title": "Bird-Dog",
+          "description": "Start on your hands and knees with your back straight. Slowly extend your right arm and left leg together, then return to the starting position. Repeat with your left arm and right leg. Complete 8 repetitions on each side.",
+          "durationMinutes": 5,
+          "sets": 2,
+          "repetitions": 8,
+          "restBetweenSets": "60-90 seconds",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After glute bridges",
+          "equipmentNeeded": ["Exercise mat"],
+          "safetyNote": "Move slowly and avoid twisting your back. Extend only as far as you can while staying balanced."
+        },
+        {
+          "taskId": "cooldown-p1-t6",
+          "title": "Gentle Cool-Down",
+          "description": "Finish your workout with a few minutes of slow walking, relaxed shoulder movements and gentle stretching. Let your breathing return to normal.",
+          "durationMinutes": 4,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After all exercises",
+          "equipmentNeeded": [],
+          "safetyNote": "Keep stretches gentle and comfortable. Never bounce or force a stretch."
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Strength & Control",
+      "description": "Now that you're familiar with the basic movements, it's time to challenge yourself a little more. You'll try slightly harder exercise variations while still having easier options whenever you need them. Take your time, focus on your form and progress at a pace that feels right.",
+      "weeks": "5-8",
+      "tasks": [
+        {
+          "taskId": "warmup-p2-t1",
+          "title": "5-Minute Warm-Up",
+          "description": "Before every workout, spend five minutes preparing your body. March gently in place, do arm circles, shoulder rolls, hip circles, easy squats and ankle rotations.",
+          "durationMinutes": 5,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "08:00",
+          "equipmentNeeded": [],
+          "safetyNote": "Keep the warm-up light and comfortable. Do not rush through the movements."
+        },
+        {
+          "taskId": "squat-p2-t2",
+          "title": "Bodyweight Squats",
+          "description": "Stand with your feet about shoulder-width apart. Slowly lower your hips as if sitting on a chair, then return to standing. Try this version once chair squats feel comfortable.",
+          "sets": 2,
+          "repetitions": 10,
+          "durationMinutes": 5,
+          "restBetweenSets": "60-90 seconds",
+          "mainVariation": "Regular bodyweight squat",
+          "easierVariation": "Chair squat",
+          "progressionTip": "Try the regular version when you can complete chair squats comfortably with good form.",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After warm-up",
+          "equipmentNeeded": ["None", "chair for easier variation"],
+          "safetyNote": "Keep your feet grounded and knees comfortable. Use a chair if you need extra support."
+        },
+        {
+          "taskId": "pushup-p2-t3",
+          "title": "Incline Push-Ups",
+          "description": "Place your hands on a stable, waist-height surface and slowly lower your chest towards it. Push back up while keeping your body aligned.",
+          "sets": 2,
+          "repetitions": 10,
+          "durationMinutes": 5,
+          "restBetweenSets": "60-90 seconds",
+          "mainVariation": "Incline push-up on a stable surface",
+          "easierVariation": "Wall push-up",
+          "progressionTip": "Choose a slightly lower stable surface only when the current version feels comfortable and controlled.",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After squats",
+          "equipmentNeeded": ["Stable wall or secure countertop"],
+          "safetyNote": "Make sure the surface cannot move or tip. Keep your movements controlled and avoid straining your shoulders."
+        },
+        {
+          "taskId": "split_squat-p2-t4",
+          "title": "Supported Split Squats",
+          "description": "Stand with one foot slightly in front of the other and hold a stable support for balance. Gently bend your knees, lower yourself a little, and return to standing. Complete 10 repetitions on one leg, then switch sides and complete 10 repetitions on the other leg.",
+          "sets": 2,
+          "repetitions": 10,
+          "durationMinutes": 6,
+          "restBetweenSets": "60-90 seconds",
+          "mainVariation": "Supported split squat",
+          "easierVariation": "Shallow supported split squat",
+          "progressionTip": "Gradually increase your comfortable range of movement rather than trying to go lower immediately.",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After incline push-ups",
+          "equipmentNeeded": ["Stable support such as a wall or fixed railing"],
+          "safetyNote": "Use support throughout the movement. Keep your balance and stop if your knees or hips feel uncomfortable."
+        },
+        {
+          "taskId": "plank-p2-t5",
+          "title": "Beginner Plank",
+          "description": "Place your forearms on the floor and rest your knees on the ground. Keep your body comfortably aligned and hold the position while breathing normally.",
+          "sets": 2,
+          "holdDurationSeconds": 15,
+          "durationMinutes": 3,
+          "restBetweenSets": "60-90 seconds",
+          "mainVariation": "Knee plank",
+          "easierVariation": "Wall plank",
+          "progressionTip": "Increase the holding time gradually when 15 seconds feels comfortable. There is no need to rush towards a full plank.",
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After split squats",
+          "equipmentNeeded": ["Exercise mat or comfortable floor"],
+          "safetyNote": "Keep breathing normally and avoid letting your lower back sag. Stop if you feel discomfort."
+        },
+        {
+          "taskId": "cooldown-p2-t6",
+          "title": "Gentle Cool-Down",
+          "description": "End each workout with slow walking and a few gentle stretches for your legs, shoulders and back. Take a moment to relax and let your breathing settle.",
+          "durationMinutes": 4,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri"],
+          "recommendedTime": "After all exercises",
+          "equipmentNeeded": [],
+          "safetyNote": "Keep every movement gentle. Do not force your body into uncomfortable positions."
+        }
+      ]
+    }
+  ]
+}
+
