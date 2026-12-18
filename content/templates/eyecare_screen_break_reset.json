@@ -1,0 +1,95 @@
+{
+  "id": "eyecare-screen-break-reset-v1",
+  "title": "2-Week Screen & Eye Strain Reset",
+  "category": "eyecare",
+  "description": "A simple 2-week habit plan to cut down laptop eye strain using short focus breaks, better screen lighting, and phone-free gaps during the day.",
+  "targetAudience": "Students and programmers spending long hours on laptops and phones",
+  "estimatedDurationWeeks": 2,
+  "safetyDisclaimer": "This is a general screen-comfort habit plan, not medical advice. If you have persistent blurry vision, eye pain, or frequent headaches, please see an optometrist or doctor.",
+  "milestones": [
+    {
+      "weekNumber": 1,
+      "title": "Regular Focus Breaks",
+      "rewardBadge": "20-20-20 Starter"
+    },
+    {
+      "weekNumber": 2,
+      "title": "Balanced Screen Habits",
+      "rewardBadge": "Eye Comfort Pro"
+    }
+  ],
+  "phases": [
+    {
+      "phaseNumber": 1,
+      "title": "Week 1: Fix Lighting & Add Micro-Breaks",
+      "tasks": [
+        {
+          "taskId": "eyecare-p1-t1",
+          "title": "Match Screen Brightness to Room Light",
+          "description": "Before starting work, adjust your laptop brightness so it is not brighter than the wall behind it and tilt the screen slightly to avoid overhead glare.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "09:30",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "eyecare-p1-t2",
+          "title": "20-20-20 Distance Look Breaks",
+          "description": "Every 20 minutes of study or coding, look at something at least 20 feet away (out a window or across the room) for 20 seconds and blink slowly a few times.",
+          "durationMinutes": 5,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "11:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "eyecare-p1-t3",
+          "title": "Screen-Free Lunch Break",
+          "description": "Keep your phone face-down and laptop closed while eating lunch so your eyes get a continuous 20-minute break from close-up focus.",
+          "durationMinutes": 20,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "13:00",
+          "equipmentNeeded": []
+        }
+      ]
+    },
+    {
+      "phaseNumber": 2,
+      "title": "Week 2: Evening Glare Cut & Eye Mobility",
+      "tasks": [
+        {
+          "taskId": "eyecare-p2-t1",
+          "title": "Conscious Blink & Palming Reset",
+          "description": "Close your eyes gently and rest your warm palms lightly over your eyelids (without pressing on the eyes) for 2 minutes during your afternoon slump.",
+          "durationMinutes": 3,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "16:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "eyecare-p2-t2",
+          "title": "Warm Night Light After Sunset",
+          "description": "Turn on warm colour temperature (Night Light / True Tone) on both your phone and laptop after 7:00 PM and bump font size up a notch if you are squinting.",
+          "durationMinutes": 2,
+          "frequency": "daily",
+          "dayOfWeek": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+          "recommendedTime": "19:00",
+          "equipmentNeeded": []
+        },
+        {
+          "taskId": "eyecare-p2-t3",
+          "title": "End-of-Day Outdoor Horizon Walk",
+          "description": "Take a short walk outside without looking at your phone so your eyes stay focused on distant objects in natural light.",
+          "durationMinutes": 15,
+          "frequency": "specific_days",
+          "dayOfWeek": ["Mon", "Wed", "Fri", "Sun"],
+          "recommendedTime": "17:30",
+          "equipmentNeeded": []
+        }
+      ]
+    }
+  ]
+}
