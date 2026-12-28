@@ -10,7 +10,9 @@ class UserProfile {
     this.focusCategories = const <String>[],
     this.experienceLevel = 'beginner',
     this.dailyAvailableMinutes = 15,
+    this.environment,
     this.preferredReminderTime,
+    this.eveningReminderTime,
     this.streakDays = 0,
     this.longestStreak = 0,
     this.completedTasksCount = 0,
@@ -26,7 +28,9 @@ class UserProfile {
   final List<String> focusCategories;
   final String experienceLevel;
   final int dailyAvailableMinutes;
+  final String? environment;
   final String? preferredReminderTime;
+  final String? eveningReminderTime;
   final int streakDays;
   final int longestStreak;
   final int completedTasksCount;
@@ -43,7 +47,14 @@ class UserProfile {
       focusCategories: _asStringList(json['focusCategories']),
       experienceLevel: (json['experienceLevel'] as String?) ?? 'beginner',
       dailyAvailableMinutes: _asInt(json['dailyAvailableMinutes']) ?? 15,
+      environment: _asNullableString(
+        json['environment'] ??
+            json['setup'] ??
+            json['homeOrGym'] ??
+            json['equipmentSetup'],
+      ),
       preferredReminderTime: _asNullableString(json['preferredReminderTime']),
+      eveningReminderTime: _asNullableString(json['eveningReminderTime']),
       streakDays: _asInt(json['streakDays']) ?? 0,
       longestStreak: _asInt(json['longestStreak']) ?? 0,
       completedTasksCount: _asInt(json['completedTasksCount']) ?? 0,
@@ -62,8 +73,11 @@ class UserProfile {
       'focusCategories': List<String>.from(focusCategories),
       'experienceLevel': experienceLevel,
       'dailyAvailableMinutes': dailyAvailableMinutes,
+      if (environment != null) 'environment': environment,
       if (preferredReminderTime != null)
         'preferredReminderTime': preferredReminderTime,
+      if (eveningReminderTime != null)
+        'eveningReminderTime': eveningReminderTime,
       'streakDays': streakDays,
       'longestStreak': longestStreak,
       'completedTasksCount': completedTasksCount,
@@ -81,8 +95,12 @@ class UserProfile {
     List<String>? focusCategories,
     String? experienceLevel,
     int? dailyAvailableMinutes,
+    String? environment,
+    bool clearEnvironment = false,
     String? preferredReminderTime,
     bool clearPreferredReminderTime = false,
+    String? eveningReminderTime,
+    bool clearEveningReminderTime = false,
     int? streakDays,
     int? longestStreak,
     int? completedTasksCount,
@@ -101,9 +119,13 @@ class UserProfile {
       experienceLevel: experienceLevel ?? this.experienceLevel,
       dailyAvailableMinutes:
           dailyAvailableMinutes ?? this.dailyAvailableMinutes,
+      environment: clearEnvironment ? null : (environment ?? this.environment),
       preferredReminderTime: clearPreferredReminderTime
           ? null
           : (preferredReminderTime ?? this.preferredReminderTime),
+      eveningReminderTime: clearEveningReminderTime
+          ? null
+          : (eveningReminderTime ?? this.eveningReminderTime),
       streakDays: streakDays ?? this.streakDays,
       longestStreak: longestStreak ?? this.longestStreak,
       completedTasksCount: completedTasksCount ?? this.completedTasksCount,
@@ -126,7 +148,9 @@ class UserProfile {
         listEquals(other.focusCategories, focusCategories) &&
         other.experienceLevel == experienceLevel &&
         other.dailyAvailableMinutes == dailyAvailableMinutes &&
+        other.environment == environment &&
         other.preferredReminderTime == preferredReminderTime &&
+        other.eveningReminderTime == eveningReminderTime &&
         other.streakDays == streakDays &&
         other.longestStreak == longestStreak &&
         other.completedTasksCount == completedTasksCount &&
@@ -144,7 +168,9 @@ class UserProfile {
     Object.hashAll(focusCategories),
     experienceLevel,
     dailyAvailableMinutes,
+    environment,
     preferredReminderTime,
+    eveningReminderTime,
     streakDays,
     longestStreak,
     completedTasksCount,
